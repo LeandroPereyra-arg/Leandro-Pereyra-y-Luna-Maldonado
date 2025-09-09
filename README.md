@@ -1,4 +1,4 @@
-# Proyecto Aulico
+# Proyecto REACT
 
 # Frontend
 instalacion dentro de Frontend Ejecucion
@@ -11,5 +11,5 @@ npm run dev
 ```
 ## Docente Gareis Pablo
 ### Alumnos:
- Alvarez Santiago
- Martinez Alexis
+Leandro Pereyra
+Luna Maldonado
